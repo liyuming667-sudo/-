@@ -1,0 +1,246 @@
+{
+  "lanes": {
+    "lane_lines": [
+      [
+        [
+          300.0,
+          100.0
+        ],
+        [
+          300.0,
+          500.0
+        ]
+      ],
+      [
+        [
+          500.0,
+          100.0
+        ],
+        [
+          500.0,
+          500.0
+        ]
+      ]
+    ],
+    "zebra_crossings": [
+      [
+        [
+          320.0,
+          220.0
+        ],
+        [
+          480.0,
+          220.0
+        ],
+        [
+          480.0,
+          300.0
+        ],
+        [
+          320.0,
+          300.0
+        ]
+      ]
+    ]
+  },
+  "frame_results": [
+    {
+      "frame_id": 1,
+      "vehicles": [
+        {
+          "id": 1,
+          "cls": 0,
+          "cls_name": "car",
+          "box": [
+            340,
+            220,
+            20,
+            60
+          ],
+          "center": [
+            350.0,
+            250.0
+          ],
+          "speed": 130.0
+        },
+        {
+          "id": 2,
+          "cls": 0,
+          "cls_name": "car",
+          "box": [
+            350,
+            300,
+            20,
+            60
+          ],
+          "center": [
+            360.0,
+            330.0
+          ],
+          "speed": 60.0
+        },
+        {
+          "id": 3,
+          "cls": 2,
+          "cls_name": "non_motor",
+          "box": [
+            440,
+            230,
+            20,
+            60
+          ],
+          "center": [
+            450.0,
+            260.0
+          ],
+          "speed": 30.0
+        }
+      ],
+      "alerts": [
+        {
+          "type": "zebra_occupation",
+          "track_id": 1,
+          "message": "机动车 1 进入斑马线区域",
+          "level": "high"
+        },
+        {
+          "type": "overspeed_risk",
+          "track_id": 1,
+          "message": "目标 1 相对速度偏高 (130.00)",
+          "level": "medium"
+        },
+        {
+          "type": "non_motor_abnormal",
+          "track_id": 3,
+          "message": "非机动车 3 进入敏感区域",
+          "level": "medium"
+        }
+      ],
+      "summary": {
+        "total": 3,
+        "high": 1,
+        "medium": 2,
+        "low": 0,
+        "by_type": {
+          "zebra_occupation": 1,
+          "overspeed_risk": 1,
+          "non_motor_abnormal": 1
+        }
+      }
+    },
+    {
+      "frame_id": 2,
+      "vehicles": [
+        {
+          "id": 1,
+          "cls": 0,
+          "cls_name": "car",
+          "box": [
+            340,
+            230,
+            20,
+            60
+          ],
+          "center": [
+            350.0,
+            260.0
+          ],
+          "speed": 132.0
+        },
+        {
+          "id": 2,
+          "cls": 0,
+          "cls_name": "car",
+          "box": [
+            345,
+            290,
+            20,
+            60
+          ],
+          "center": [
+            355.0,
+            320.0
+          ],
+          "speed": 62.0
+        },
+        {
+          "id": 3,
+          "cls": 2,
+          "cls_name": "non_motor",
+          "box": [
+            442,
+            232,
+            20,
+            60
+          ],
+          "center": [
+            452.0,
+            262.0
+          ],
+          "speed": 28.0
+        }
+      ],
+      "alerts": [
+        {
+          "type": "zebra_occupation",
+          "track_id": 1,
+          "message": "机动车 1 进入斑马线区域",
+          "level": "high"
+        },
+        {
+          "type": "reverse_driving",
+          "track_id": 1,
+          "message": "目标 1 疑似逆行",
+          "level": "high"
+        },
+        {
+          "type": "overspeed_risk",
+          "track_id": 1,
+          "message": "目标 1 相对速度偏高 (132.00)",
+          "level": "medium"
+        },
+        {
+          "type": "non_motor_abnormal",
+          "track_id": 3,
+          "message": "非机动车 3 进入敏感区域",
+          "level": "medium"
+        },
+        {
+          "type": "collision_risk",
+          "track_id": [
+            1,
+            2
+          ],
+          "message": "目标 1 与 2 存在碰撞风险",
+          "level": "medium"
+        }
+      ],
+      "summary": {
+        "total": 5,
+        "high": 2,
+        "medium": 3,
+        "low": 0,
+        "by_type": {
+          "zebra_occupation": 1,
+          "reverse_driving": 1,
+          "overspeed_risk": 1,
+          "non_motor_abnormal": 1,
+          "collision_risk": 1
+        }
+      }
+    }
+  ],
+  "total_summary": {
+    "total": 8,
+    "high": 3,
+    "medium": 5,
+    "low": 0,
+    "by_type": {
+      "zebra_occupation": 2,
+      "overspeed_risk": 2,
+      "non_motor_abnormal": 2,
+      "reverse_driving": 1,
+      "collision_risk": 1
+    }
+  }
+}
